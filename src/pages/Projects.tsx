@@ -13,6 +13,7 @@ const projects = [
     tags: [
       "Next js",
       "Tailwind CSS",
+      "English & Tamil",
       "shadcn UI",
       "Node js",
       "Express js",
@@ -25,8 +26,28 @@ const projects = [
     githubUrl: "https://github.com/Samuel-joseph05",
     color: "from-purple-400 to-purple-600",
   },
-   
-  {id: 2,
+   {
+  id: 2,
+  title: "Vengal Village Welfare System",
+  description:
+    "A bilingual village welfare management platform that enables residents to submit and track complaints with image uploads. Features include secure admin authentication, complaint management, status tracking, email notifications, and an admin dashboard for monitoring village issues.",
+  image: "/Vengal_project.png",
+  tags: [
+    "Next.js",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Prisma ORM",
+    "Cloudinary",
+    "JWT Authentication",
+    "Resend",
+    "REST API",
+    "English & Tamil",
+  ],
+  liveUrl: "https://vengal-village-connect.vercel.app/",
+  githubUrl: "https://github.com/Samuel-joseph05/vengal-village-connect",
+  color: "from-red-500 to-red-700",
+},
+  {id: 3,
   title: "Rithamika Boutique",
   description:
     "Designed and developed a responsive boutique website using Next.js, Tailwind CSS, and Framer Motion, featuring bilingual English/Tamil support, interactive product catalogs, and WhatsApp integration for streamlined customer enquiries.",
@@ -44,7 +65,7 @@ const projects = [
   color: "from-amber-500 to-yellow-600",
 },
   {
-    id: 3,
+    id: 4,
     title: "TrackEx",
     description:
       "TrackEx is a full-stack expense tracking web application built with Next.js, Tailwind CSS, Node.js, Express.js, and MongoDB. It allows users to securely manage expenses with authentication, CRUD operations, search, filtering, pagination, and dashboard-based expense summaries.",
@@ -55,7 +76,7 @@ const projects = [
     color: "from-gray-500 to-gray-600",
   },
   {
-    id: 4,
+    id: 5,
     title: "Movies-Hub",
     description:
       "Created a modern movie discovery application with TMDB API integration, featuring real-time movie search, favorite movie management, and a responsive UI optimized for a seamless user experience.",
@@ -67,7 +88,7 @@ const projects = [
   },
 
   {
-    id: 5,
+    id: 6,
     title: "Pet Nose-print Idenfication",
     description:
       "Designed and developed an AI-powered Pet Nose Identification System that leverages deep learning to identify cats, dogs, and cows through their unique nose prints, supporting secure pet identification and veterinary record management. Built using HTML, CSS, JavaScript, Flask, TensorFlow, and PyTorch.",
@@ -78,17 +99,17 @@ const projects = [
     color: "from-green-500 to-teal-600",
   },
 
-  {
-    id: 6,
-    title: "Alexatra E-Commerce ",
-    description:
-      "A modern e-commerce platform built with Html, CSS, JavaScript. Features real-time inventory management and responsive design.",
-    image: "Alexatra.png",
-    tags: ["Html", "CSS", "JavaScript"],
-    liveUrl: "https://alexatra-e-commerce.vercel.app/",
-    githubUrl: "https://github.com/Samuel-joseph05",
-    color: "from-pink-500 to-pink-600",
-  },
+  // {
+  //   id: 6,
+  //   title: "Alexatra E-Commerce ",
+  //   description:
+  //     "A modern e-commerce platform built with Html, CSS, JavaScript. Features real-time inventory management and responsive design.",
+  //   image: "Alexatra.png",
+  //   tags: ["Html", "CSS", "JavaScript"],
+  //   liveUrl: "https://alexatra-e-commerce.vercel.app/",
+  //   githubUrl: "https://github.com/Samuel-joseph05",
+  //   color: "from-pink-500 to-pink-600",
+  // },
 
 ];
 
